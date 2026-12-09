@@ -1,0 +1,14 @@
+{
+  "name": "npm-publish-guard",
+  "version": "0.1.0",
+  "description": "Audit npm package metadata and packed files before publishing.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "bin": { "npm-publish-guard": "./bin/cli.js" },
+  "files": ["bin/", "src/"],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/audit.js && node --check bin/cli.js && node --check test/audit.test.js"
+  }
+}
